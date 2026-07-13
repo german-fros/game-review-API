@@ -1,0 +1,9 @@
+com/personal/game_review/repositories/GameRepositoryTest.class
+com/personal/game_review/controllers/GameControllerTest.class
+com/personal/game_review/controllers/AuthenticationControllerTest.class
+com/personal/game_review/security/AuthenticationControllerTest.class
+com/personal/game_review/services/GameServiceTest.class
+com/personal/game_review/GameRatingApplicationTests.class
+com/personal/game_review/repositories/UserRepositoryTest.class
+com/personal/game_review/services/PostServiceTest.class
+com/personal/game_review/services/ProfileServiceTest.class
