@@ -1,0 +1,17 @@
+com/personal/game_rating/dtos/user/UserUpdatePasswordDTO.class
+com/personal/game_rating/dtos/profile/ProfileUpdateBioDTO.class
+com/personal/game_rating/dtos/post/PostResponseDTO.class
+com/personal/game_rating/dtos/profile/ProfileUpdateUsernameDTO.class
+com/personal/game_rating/dtos/profile/ProfileCreateDTO.class
+com/personal/game_rating/controllers/GameController.class
+com/personal/game_rating/dtos/post/PostCreateDTO.class
+com/personal/game_rating/controllers/ProfileController.class
+com/personal/game_rating/dtos/profile/ProfileResponseDTO.class
+com/personal/game_rating/repositories/ProfileRepository.class
+com/personal/game_rating/domain/Post.class
+com/personal/game_rating/infra/security/DataIsolationAspect.class
+com/personal/game_rating/domain/User.class
+com/personal/game_rating/domain/Profile.class
+com/personal/game_rating/services/ProfileService.class
+com/personal/game_rating/dtos/user/UserUpdateEmailDTO.class
+com/personal/game_rating/services/PostService.class

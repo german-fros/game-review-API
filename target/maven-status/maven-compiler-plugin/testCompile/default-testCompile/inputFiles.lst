@@ -1,0 +1,9 @@
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/GameRatingApplicationTests.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/controllers/AuthenticationControllerTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/controllers/GameControllerTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/repositories/GameRepositoryTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/repositories/UserRepositoryTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/security/AuthenticationControllerTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/services/GameServiceTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/services/PostServiceTest.java
+/home/germanfros/Spring/game-rating/src/test/java/com/personal/game_rating/services/ProfileServiceTest.java
