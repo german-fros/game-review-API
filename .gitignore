@@ -1,16 +1,23 @@
-# Compiled class file
+# Compiled class files
 *.class
 
-# Log file
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Logs
 *.log
 
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# Package files
 *.jar
 *.war
 *.nar
@@ -19,6 +26,14 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# OS
+.DS_Store
+
+# Environment / secrets
+.env
+application-local.properties
+application-local.yml
+
+# VM crash logs
 hs_err_pid*
 replay_pid*
